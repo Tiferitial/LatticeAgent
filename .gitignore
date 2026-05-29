@@ -1,0 +1,45 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Runtime data and generated artifacts
+output/
+output/*.db
+output/*.sqlite
+output/*.sqlite3
+output/*.stl
+rag/chroma_db/
+chroma_db/
+
+# Local archives and generated documents
+*.zip
+data/*.pdf
+
+# Personal/interview-only files
+docs/面试用/
+
+# Local scratch / temporarily unrelated research notes
+text_P0.py
+docs/知识库扩充文献清单.md
